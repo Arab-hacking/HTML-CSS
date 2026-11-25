@@ -6,7 +6,19 @@
   font-weight: normal;
   font-style: normal;
 }
-
+@font-face {
+  src: url("../fonts/Sequel-Sans-Book-Disp.ttf") format("truetype");
+  font-family: "Book Disp";
+  font-weight: normal;
+  font-style: normal;
+  font-weight: 100;
+}
+@font-face {
+  src: url("../fonts/Sequel-Sans-Bold-Disp.ttf") format("truetype");
+  font-family: "Bold Disp";
+  font-weight: normal;
+  font-style: normal;
+}
 @font-face {
   font-family: "DM Bold";
   src: url("../fonts/DMSans-Bold.ttf") format("truetype");
@@ -69,6 +81,7 @@ img {
   width: 100%;
   height: 92px;
   background-color: #ffffff;
+  box-shadow: 0px -1px 12px 0 rgb(145 145 145 / 15%);
 }
 
 .header-nav {
@@ -519,23 +532,63 @@ width: 600px;
 }
 .Trending{
   margin-top: 80px;
+  background-color: #EBEEF3;
 }
-.left-button{
 
-  width: 70.00001525878906px;
-  height: 50.000038146972656px;
+/* 1. Подключаем шрифты (проверьте, есть ли у вас файл Book-Disp в папке ../fonts/) */
+@font-face {
+  src: url("../fonts/Sequel-Sans-Book-Disp.ttf") format("truetype");
+  font-family: "Book Disp";
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  src: url("../fonts/Sequel-Sans-Bold-Disp.ttf") format("truetype");
+  font-family: "Bold Disp";
+  font-weight: normal;
+  font-style: normal;
+}
+
+.groupDL {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+  margin: 25px;
+  padding: 0;
+}
+
+.groupDL h3 {
+  font-family: "Book Disp", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-weight: 300;
+  color: #8E8E8E;   
+  font-size: 24px;
+  line-height: 60px;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.groupDL h3.dlactive {
+  font-family: "Bold Disp", sans-serif;
+  font-weight: normal;
+  color: #262626;  
+}
+
+.left-button,
+.right-button {
+  width: 70px;
+  height: 50px;
   border: none;
-  margin-top: 20px;
-  margin-left: 809px;
   border-radius: 3px;
+}
+
+.left-button {
   background-color: #BAB8B8;
 }
-.right-button{
-  width: 70.00001525878906px;
-  height: 50.000038146972656px;
-  border: none;
-  margin-top: 20px;
-  margin-left: 200px;
-  border-radius: 3px;
+
+.right-button {
   background-color: #262626;
 }
