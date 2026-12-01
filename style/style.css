@@ -64,7 +64,7 @@ body {
   overflow-x: hidden;
   font-family: "DM Regular", "DM Sans", sans-serif;
   color: #262626;
-  background: linear-gradient(180deg, #f9fafc 0%, #ffffff 65%);
+  background-color: #F9FAFC;
 }
 
 a {
@@ -533,9 +533,11 @@ width: 600px;
 .Trending{
   margin-top: 80px;
   background-color: #EBEEF3;
+  border-radius: 6px;
+  height: 630px;
 }
 
-/* 1. Подключаем шрифты (проверьте, есть ли у вас файл Book-Disp в папке ../fonts/) */
+
 @font-face {
   src: url("../fonts/Sequel-Sans-Book-Disp.ttf") format("truetype");
   font-family: "Book Disp";
@@ -572,9 +574,17 @@ width: 600px;
 }
 
 .groupDL h3.dlactive {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background-color: #222222; 
+  color: #ffffff;          
   font-family: "Bold Disp", sans-serif;
-  font-weight: normal;
-  color: #262626;  
+  font-weight: 700;
+  font-size: 18px;
+  border-radius: 50%;      
 }
 
 .left-button,
@@ -591,4 +601,57 @@ width: 600px;
 
 .right-button {
   background-color: #262626;
+}
+.RN-CR {
+  margin-top: 80px;
+  width: 100%;
+}
+
+.RN-CR h1,
+.RN-CR h2 {
+  font-family: "DM Sans", "DM Regular", sans-serif;
+  font-weight: 500;
+  font-size: 28px;
+  color: #262626;
+  text-align: left;
+  margin: 0 0 0px 0;
+}
+.RN-CR > ul {
+  display: flex;
+  list-style: none;
+  list-style-type: none;
+  padding: 0;
+  gap: 30px;
+}
+.RN-1, .RN-2{
+  width: 270px;
+  height: 300px;
+  background-color: #EBEEF3;
+  border-radius: 6px;
+}
+.RN{
+  margin-top: 16px;
+  display: flex;
+  gap: 30px;
+}
+.CR {
+  display: flex;
+  width: 570px;
+  height: 300px;
+  background-color:  #EBEEF3;
+  margin-top: 16px;
+  border-radius: 6px;
+}
+.Square {
+  height: 70px;
+  width: 70px;
+  background-color: #000000;    
+  gap: 10px;
+}
+.RN-2-UL{
+  list-style: none;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  gap: 10px;
 }
