@@ -1,0 +1,202 @@
+.article-feed {
+  width: 880px;
+  margin: 0 auto;
+}
+
+.article-page .articles-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.article-page .article-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #e6e9ef;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(38, 38, 38, 0.04);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.article-page .article-card:hover {
+  border-color: #cfd6df;
+  box-shadow: 0 6px 18px rgba(38, 38, 38, 0.07);
+}
+
+.article-page .card-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 470px;
+  border-radius: 3px;
+  overflow: hidden;
+  background-color: #ebeef3;
+}
+
+.article-page .card-image-wrapper img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.article-page .article-card:hover .card-image-wrapper img {
+  transform: scale(1.04);
+}
+
+.article-page .card-image-wrapper img[src=""] {
+  display: none;
+}
+
+.article-page .category-badge {
+  position: absolute;
+  top: 14px;
+  right: 21px;
+  z-index: 1;
+  padding: 6px 10px;
+  font-family: "DM Sans", "DM Regular", sans-serif;
+  font-size: 12px;
+  line-height: 1;
+  color: #ffffff;
+  background: rgba(0, 0, 0, 0.6);
+  border: 1.4px solid #ebeef3;
+  border-radius: 4px;
+}
+
+.article-page .author-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+  font-family: "DM Sans", "DM Regular", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #262626;
+}
+
+.article-page .avatar-wrapper {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #e1e8f0;
+}
+
+.article-page .avatar-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.article-page .avatar-image[src=""] {
+  display: none;
+}
+
+.article-page .article-date {
+  display: block;
+  margin-top: 14px;
+  font-family: "DM Sans", "DM Regular", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #717171;
+}
+
+.article-page .article-title {
+  font-family: "DM Sans", "DM Regular", sans-serif;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 29px;
+  color: #262626;
+  margin: 12px 0 0 0;
+}
+
+.article-page .article-excerpt {
+  font-family: "DM Sans", "DM Regular", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  color: #696969;
+  margin: 10px 0 0 0;
+}
+
+.article-page .article-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid #eef1f5;
+}
+
+.article-page .action-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 34px;
+  padding: 0 12px;
+  font-family: "DM Sans", "DM Regular", sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 1;
+  color: #717171;
+  background-color: #ebeef3;
+  border: 1.4px solid transparent;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.article-page .action-icon {
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.article-page .action-button:hover {
+  color: #262626;
+  background-color: #e1e8f0;
+  border-color: #b8c2ce;
+  transform: translateY(-2px);
+}
+
+.article-page .like-button:hover .action-icon {
+  transform: scale(1.12);
+}
+
+.article-page .comment-button:hover .action-icon {
+  transform: translateY(-1px);
+}
+
+.article-page .like-button.active {
+  color: #d32f2f;
+  background-color: #fdecec;
+  border-color: #f5c2c0;
+}
+
+.article-page .like-button.active .action-icon path {
+  fill: #d32f2f;
+}
+
+.article-page .like-button.active:hover {
+  color: #b71c1c;
+  background-color: #fbdada;
+  border-color: #ef9a9a;
+}
+
+.article-page .article-buttons {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 24px 0 70px 0;
+  padding: 0;
+}
+
+.article-page .article-buttons li {
+  display: flex;
+}
