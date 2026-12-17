@@ -1,0 +1,357 @@
+.profile-section {
+  width: 1170px;
+  margin: 0 auto;
+  padding-top: 40px;
+}
+
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 36px 40px;
+  background-color: #ebeef3;
+  border-radius: 6px;
+}
+
+.profile-user {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.profile-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: #262626;
+  color: #ffffff;
+  font-family: "BL DISPLAY", "Archivo Black", sans-serif;
+  font-size: 32px;
+  flex-shrink: 0;
+}
+
+.profile-name {
+  margin: 0;
+  font-family: "BL DISPLAY", "Archivo Black", sans-serif;
+  font-size: 34px;
+  line-height: 38px;
+  text-transform: uppercase;
+  color: #262626;
+}
+
+.profile-username {
+  margin: 4px 0 0 0;
+  font-size: 14px;
+  color: #696969;
+}
+
+.profile-bio {
+  margin: 10px 0 0 0;
+  width: 580px;
+  font-size: 15px;
+  line-height: 22px;
+  color: #262626;
+}
+
+.profile-header-btn {
+  display: inline-block;
+  padding: 13px 24px;
+  background-color: #262626;
+  color: #ffffff;
+  border-radius: 6px;
+  font-family: "DM Bold", "DM Sans", sans-serif;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.profile-header-btn:hover {
+  background-color: #3a3a3a;
+}
+
+.profile-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  margin-top: 35px;
+}
+
+.profile-left {
+  width: 370px;
+  flex-shrink: 0;
+}
+
+.profile-box {
+  padding: 25px;
+  background-color: #ffffff;
+  border: 1px solid #e1e5eb;
+  border-radius: 6px;
+  margin-bottom: 25px;
+}
+
+.profile-box:last-child {
+  margin-bottom: 0;
+}
+
+.box-title {
+  margin: 0 0 18px 0;
+  font-family: "DM Bold", "DM Sans", sans-serif;
+  font-size: 20px;
+  color: #262626;
+}
+
+.info-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.info-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #ebeef3;
+  font-size: 14px;
+}
+
+.info-list li:first-child {
+  padding-top: 0;
+}
+
+.info-list li:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.info-label {
+  color: #696969;
+}
+
+.info-value {
+  font-family: "DM Bold", "DM Sans", sans-serif;
+  color: #262626;
+}
+
+.clubs-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.clubs-list li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  background-color: #f9fafc;
+  border-radius: 6px;
+}
+
+.clubs-list li:last-child {
+  margin-bottom: 0;
+}
+
+.clubs-list img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+}
+
+.club-name {
+  margin: 0;
+  font-family: "DM Bold", "DM Sans", sans-serif;
+  font-size: 14px;
+  color: #262626;
+}
+
+.club-place {
+  margin: 2px 0 0 0;
+  font-size: 12px;
+  color: #696969;
+}
+
+.clubs-more {
+  display: inline-block;
+  margin-top: 16px;
+  font-family: "DM Bold", "DM Sans", sans-serif;
+  font-size: 13px;
+  color: #262626;
+}
+
+.clubs-more:hover {
+  color: #696969;
+}
+
+.profile-right {
+  width: 770px;
+}
+
+.section-title {
+  margin: 0 0 20px 0;
+  font-family: "DM Sans", "DM Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  color: #262626;
+}
+
+.saved-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.saved-card {
+  width: 370px;
+  background-color: #ffffff;
+  border: 1px solid #e1e5eb;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.saved-card img {
+  width: 370px;
+  height: 190px;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.saved-card-content {
+  padding: 18px 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.saved-date {
+  font-size: 12px;
+  color: #696969;
+}
+
+.saved-card-title {
+  margin: 8px 0 12px 0;
+  font-family: "DM Bold", "DM Sans", sans-serif;
+  font-size: 17px;
+  line-height: 23px;
+  color: #262626;
+}
+
+.saved-link {
+  margin-top: auto;
+  font-family: "DM Bold", "DM Sans", sans-serif;
+  font-size: 13px;
+  color: #262626;
+}
+
+.saved-link:hover {
+  color: #696969;
+}
+
+.edit-box {
+  margin-top: 35px;
+  padding: 30px 35px;
+  background-color: #ffffff;
+  border: 1px solid #e1e5eb;
+  border-radius: 6px;
+}
+
+.form-row {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.form-row .form-group {
+  margin-bottom: 0;
+}
+
+.form-group label {
+  font-family: "DM Bold", "DM Sans", sans-serif;
+  font-size: 13px;
+  color: #262626;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 11px 14px;
+  border: 1px solid #cfd6df;
+  border-radius: 6px;
+  background-color: #f9fafc;
+  font-family: "DM Regular", "DM Sans", sans-serif;
+  font-size: 14px;
+  color: #262626;
+}
+
+.form-group textarea {
+  height: 85px;
+  resize: none;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-save {
+  padding: 11px 24px;
+  background-color: #262626;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-family: "DM Bold", "DM Sans", sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-save:hover {
+  background-color: #3a3a3a;
+}
+
+.btn-reset {
+  padding: 11px 22px;
+  background-color: #ebeef3;
+  color: #262626;
+  border: none;
+  border-radius: 6px;
+  font-family: "DM Bold", "DM Sans", sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-reset:hover {
+  background-color: #dcdfe4;
+}
+
+.profile-footer {
+  margin-top: 60px;
+  margin-bottom: 45px;
+}
+
+.profile-footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 28px;
+  border-top: 1px solid #dcdfe4;
+}
+
+.profile-footer-copy {
+  margin: 0;
+  font-size: 14px;
+  color: #696969;
+}
